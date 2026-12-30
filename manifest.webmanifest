@@ -1,0 +1,16 @@
+{
+  "name": "Local language models",
+  "short_name": "LLM",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#17456b",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

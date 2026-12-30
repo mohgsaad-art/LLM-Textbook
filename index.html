@@ -104,6 +104,7 @@ input[type=search],textarea{width:100%;border:1px solid var(--line);border-radiu
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 </style>
+<link rel="manifest" href="manifest.webmanifest">
 </head>
 <body>
 <header id="bar">
@@ -1973,5 +1974,6 @@ Why does a file with fewer bits per parameter also write faster?
 }
 
 </script>
+<script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {}); navigator.storage?.persist?.().catch(() => {});</script>
 </body>
 </html>
